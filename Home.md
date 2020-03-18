@@ -21,5 +21,7 @@ Welcome to the tekwebuad_1800016045 wiki!
 
 -Hasil dari instalasi 
 
+![npm node](https://user-images.githubusercontent.com/62317647/76937500-7cffc780-6927-11ea-8c2e-312b62fbf97c.png)
+
 
 
