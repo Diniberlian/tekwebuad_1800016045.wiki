@@ -4,13 +4,20 @@ Welcome to the tekwebuad_1800016045 wiki!
 
 - Node.js adalah perangkat lunak yang didesain untuk mengembangkan aplikasi berbasis web dan ditulis dalam sintask bahasa pemograman, JavaScript. Note.js ada untuk melengkapi peran JavaScript sehinigga bisa juga berlaku  sebagai bahasa pemograman yang berjalan disisi server, seperti halnya PHP, Ruby, Perl dsb. Node.js dapat berjalan disistem operasi windows, Mac OS X dan linux tanpa perlu ada perubahan kode program. Node.js memiliki pustaka server HTTP sendiri sehingga memungkinkan untuk menjalankan server web tanpa menggunakan proses server web seperti Apache atau Ngink.
 
-- Langkah-langkah untuk melakukan instalasi Node.js
 
-  1) Buka situs https://modejs.org/en/download/ dan download file binary yang diperlukan. kita akan mendownload file Setup 
+- Ekosistem Sistem Operasi pada perangkat saya menggunakn windows 10. Spesifikasi menggunakan processor Intel(R)core 
+  (TM)i3-6006u, 2.0GHz. Untuk installed memory (RAM) : 4.00GB. System type 64bit, x64-bassed processor
+
+
+- Langkah-langkah untuk melakukan instalasi Node.js
+1) Buka situs https://modejs.org/en/download/ dan download file binary yang diperlukan. kita akan mendownload file Setup 
      32-bit untuk Node.js
-  2) Double klik pada file .msi yang sudah didownload untuk memulai instalasi. klik tombol Run pada layar pertama untuk 
+2) Double klik pada file .msi yang sudah didownload untuk memulai instalasi. klik tombol Run pada layar pertama untuk 
      memulai instalasi
-  3) Klik tombol 'next' untuk melanjutkan instalasi. Kemudian, setujui lincement agreement dan klik tombol Next.
-  4) Pilih lokasi dimana Node.js perlu diinstal kemudian klik tombol 'Next'. kemudian Setuju komponen default dan klik 
+3) Klik tombol 'next' untuk melanjutkan instalasi. Kemudian, setujui lincement agreement dan klik tombol Next.
+4) Pilih lokasi dimana Node.js perlu diinstal kemudian klik tombol 'Next'. kemudian Setuju komponen default dan klik 
      tombol 'Next' 
-  5) Klik tombol instal untuk memulai instalasi kemudian klik finish jika instalasi sudah selesai
+5) Klik tombol instal untuk memulai instalasi kemudian klik finish jika instalasi sudah selesai.
+
+-Hasil dari instalasi
+
