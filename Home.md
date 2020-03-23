@@ -31,20 +31,22 @@ Welcome to the tekwebuad_1800016045 wiki!
 
 5.Langkah-langkah pengerjaan 'Instalasi Angular'
 Instalasi Angular
-•	Pastikan sudah menginstal node js
-•	Pasang Angular-CLi di global dengan cara npm install -g @angular/cli
-•	kemudian cek versi angular yang sudah di install dengan cara ng –version
-•	Buat project baru dengan cara ng new tekwebNIM
-•	Pilih YES untuk menambahkan angular routing
-•	Pilih SCSS
-•	gunakan: cd tekwebNIM
-•	Kemudian akan menampilkan localhost:2400
-•	Cek localhost pada web browser
-•	Setelah itu, cek folder project yang sudah dibuat tadi di localdisk C (folder: tekwebNIM)
-•	cek file index.html pada notepadd++/sublime
-•	kemudian buat file halamanutama.html
-•	save file halamanutama.html pada folder tekwebNIM
-•	Kirim project yang sudah dibuat melalui github
 
+•Pastikan sudah menginstal node js
+•Pasang Angular-CLi di global dengan cara npm install -g @angular/cli
+•kemudian cek versi angular yang sudah di install dengan cara ng –version
+•Buat project baru dengan cara ng new tekwebNIM
+•Pilih YES untuk menambahkan angular routing
+•Pilih SCSS
+•gunakan: cd tekwebNIM
+•Kemudian akan menampilkan localhost:2400
+•Cek localhost pada web browser
+•Setelah itu, cek folder project yang sudah dibuat tadi di localdisk C (folder: tekwebNIM)
+•cek file index.html pada notepadd++/sublime
+•kemudian buat file halamanutama.html
+•save file halamanutama.html pada folder tekwebNIM
+•Kirim project yang sudah dibuat melalui github
+
+![project03](https://user-images.githubusercontent.com/62317647/77319679-7b8a2280-6ccc-11ea-87ec-84bc0a4b2c69.PNG)
 
 
